@@ -1,0 +1,25 @@
+h1 {
+    color: #ff0000;
+    font size: 23pk;
+    font-family: Verdana,sans-serif;
+   }
+h2 {
+    color: #0000ff;
+   }
+h3 {
+    color: #00ff00;
+}
+td {
+    background-color: #f4f6f8;
+}
+.gauche {
+    background-color:#f1FF71;
+}
+.ex{
+    font-size: 30px;
+}
+#txt_bleu {
+    color: #00f;
+    font-size: 23px;
+    font-weight: bold;
+}
