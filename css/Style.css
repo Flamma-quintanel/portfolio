@@ -1,25 +1,34 @@
-h1 {
-    color: #ff0000;
-    font size: 23pk;
-    font-family: Verdana,sans-serif;
-   }
-h2 {
-    color: #0000ff;
-   }
-h3 {
-    color: #00ff00;
+h1{
+color :#FF0000;
+font-size: 23px;
+font-family:Verdana,sans-serif;
 }
-td {
-    background-color: #f4f6f8;
+h2{
+    color:#00FF00;
 }
-.gauche {
-    background-color:#f1FF71;
+h3{
+    color: #0000FF;
 }
-.ex{
+.td1{
+    background-color:#F4F6F8
+}
+.td2{
+    background-color:#EBF2FA
+}
+.td3{
+    background-color:#69A2B0
+}
+.xp{
     font-size: 30px;
 }
-#txt_bleu {
-    color: #00f;
-    font-size: 23px;
+a {
+    color:#1F4E79;
     font-weight: bold;
+    font-size: 23px;
+   
+}
+#txt_bleu{
+    color:#1F4E79;
+    font-weight: bold;
+    font-size: 23px;
 }
