@@ -1,13 +1,13 @@
 h1{
-color :#FF0000;
+color :#960200;
 font-size: 23px;
 font-family:Verdana,sans-serif;
 }
 h2{
-    color:#00FF00;
+    color:#4B4E6D;
 }
 h3{
-    color: #0000FF;
+    color: #DB2955;
 }
 .td1{
     background-color:#F4F6F8
@@ -27,8 +27,14 @@ a {
     font-size: 23px;
    
 }
+body{
+    background-color:#F3D8C7;
+}
 #txt_bleu{
     color:#1F4E79;
     font-weight: bold;
     font-size: 23px;
+}
+#menu{
+    en haut de page;
 }
