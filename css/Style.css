@@ -1,14 +1,4 @@
-h1{
-color :#960200;
-font-size: 23px;
-font-family:Verdana,sans-serif;
-}
-h2{
-    color:#4B4E6D;
-}
-h3{
-    color: #DB2955;
-}
+
 .td1{
     background-color:#F4F6F8
 }
@@ -35,6 +25,20 @@ body{
     font-weight: bold;
     font-size: 23px;
 }
-#menu{
-    en haut de page;
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+  background-color: #123c63;
+  padding: 12px 20px;
+  margin-top: 20px;
 }
+.lien-menu {
+  color: #69A2B0;
+  text-decoration: none;
+}
+table { border-collapse: collapse; }
+td    { border: 1px solid #999999;
+        padding: 8px; }

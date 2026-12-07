@@ -6,13 +6,7 @@
      <link rel="stylesheet" href="css/Style.css">
    </head>
    <body>
-     <ul id="txt_bleu" >
-        <li><a href="portfolio - Accueil.html">Accueil</a></li>
-        <li><a href="portfolio - Experiences.html">Experiences</a></li>
-        <li><a href="portfolio projet .html">Projets</a></li>
-        <li><a href="portfolio - Contact.html">Contact</a></li>
-        <li><a href="portfolio - Veille.html">Veille</a></li>
-      </ul>
+      <?php include "inc/menu.php"; ?>
        <h1>Experiences</h1>
         <table>
               <tr>
