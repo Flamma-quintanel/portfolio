@@ -34,11 +34,26 @@ body{
   background-color: #123c63;
   padding: 12px 20px;
   margin-top: 20px;
+  text-align: center;
 }
 .lien-menu {
   color: #69A2B0;
   text-decoration: none;
+  text-align: center;
+}
+nav ul {
+  display: flex;
+  justify-content: center; 
+  gap: 40px;              
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 table { border-collapse: collapse; }
 td    { border: 1px solid #999999;
-        padding: 8px; }
+        padding: 8px; 
+    text-align: center;}
+.p {
+    font-size: 20px;
+    color: #1F4E79;
+}
