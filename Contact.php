@@ -5,7 +5,7 @@
      <title>Portfolio</title>
      <link rel="stylesheet" href="css/Style.css">
    </head>
-   <body>
+   <body class="page-centree">
       <?php include "inc/menu.php"; ?>
        <h1>Contact</h1>
        <p>vous pouvez me contacter par mon adresse mail ou m'appelé avec mon numéros si dessous</p>

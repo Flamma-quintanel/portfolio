@@ -1,3 +1,6 @@
+<?php
+$page = basename($_SERVER['PHP_SELF']);
+?>
 <nav>
   <ul class="menu">
     <li><a class="lien-menu <?= $page === 'Accueil.php' ? 'active' : '' ?>" href="Accueil.php">Accueil</a></li>

@@ -37,9 +37,20 @@ body{
   text-align: center;
 }
 .lien-menu {
-  color: #69A2B0;
+  display: inline-block;
+  color: #F3D8C7;
   text-decoration: none;
   text-align: center;
+  padding: 8px 18px;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+.lien-menu:hover {
+  color: #E07A5F;
+}
+.lien-menu.active {
+  background-color: #F3D8C7;
+  color: #123c63;
 }
 nav ul {
   display: flex;
@@ -56,4 +67,96 @@ td    { border: 1px solid #999999;
 .p {
     font-size: 20px;
     color: #1F4E79;
+}
+
+.titre-page {
+  text-align: center;
+  color: #1F4E79;
+  margin-top: 30px;
+}
+.projet {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #FFF7F2;
+  border-top: 5px solid #E07A5F;
+  border-radius: 10px;
+  padding: 20px 30px;
+  box-shadow: 0 2px 6px rgba(18, 60, 99, 0.15);
+  font-size: 18px;
+  line-height: 1.5;
+  color: #1F4E79;
+}
+.projet h2 {
+  text-align: center;
+  margin-top: 0;
+}
+.projet li {
+  margin-bottom: 8px;
+}
+.documents {
+  text-align: center;
+}
+.bouton-pdf {
+  display: inline-block;
+  margin: 8px 12px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #123c63;
+  color: #F3D8C7;
+  font-size: 18px;
+  text-decoration: none;
+}
+.bouton-pdf:hover {
+  background-color: #E07A5F;
+  color: #FFFFFF;
+}
+
+.texte-accueil {
+  font-size: 20px;
+}
+.lien-cv {
+  color: black;
+}
+
+.theme {
+  text-align: center;
+  font-size: 20px;
+  color: #1F4E79;
+}
+
+.articles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin: 30px 0;
+}
+.article {
+  width: 90%;
+  max-width: 700px;
+  background-color: #FFF7F2;
+  border-top: 5px solid #E07A5F;
+  border-radius: 10px;
+  padding: 20px 25px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(18, 60, 99, 0.15);
+}
+.article1 {
+  text-decoration: none;
+}
+.article2 {
+  color: #E07A5F;
+}
+.source {
+  font-style: italic;
+  font-size: 16px;
+  color: #555555;
+  margin: 8px 0 12px;
+}
+.description {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #1F4E79;
+  margin: 0;
 }
