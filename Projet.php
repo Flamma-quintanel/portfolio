@@ -21,7 +21,7 @@
       </div>
 
       <div class="projet">
-        <h2>Partie SISR : l'infrastructure informatique</h2>
+        <h2>Partie SISR : Infrastructure informatique de TechSolutions</h2>
         <p>J'ai proposé une infrastructure informatique complète pour les sept départements de TechSolutions : les postes de travail, les logiciels, le réseau et la cybersécurité.</p>
         <ul>
           <li><strong>50 postes en trois profils :</strong> bureautique (25 postes), développement et infrastructure (20 postes) et création UX/UI (5 postes), plus un ordinateur portable pour chacun des 5 membres de la Direction.</li>
