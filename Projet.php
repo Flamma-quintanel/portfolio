@@ -18,6 +18,8 @@
           <li><strong>Gestion des comptes :</strong> l'administrateur peut ajouter et supprimer les comptes des salariés ; un client peut créer son compte, voir ses informations et supprimer son compte.</li>
           <li><strong>Base de données :</strong> trois tables (utilisateurs, clients, messages) et des requêtes préparées avec PDO pour se protéger des injections SQL.</li>
         </ul>
+         <p>
+          <a class="bouton-pdf" href="documents/Techsolutions Index.pdf" target="_blank">Voir le site web (PDF)</a>
       </div>
 
       <div class="projet">
@@ -32,7 +34,7 @@
           <li><strong>Cybersécurité :</strong> authentification à deux facteurs, chiffrement BitLocker, VPN pour les portables, sauvegardes 3-2-1 et respect du RGPD.</li>
           <li><strong>Devis n°67 :</strong> 82 759,99 € HT pour l'ensemble des postes, construit à partir de mon catalogue de composants.</li>
         </ul>
-        <p class="documents">
+        <p>
           <a class="bouton-pdf" href="documents/devis_TechSolutions.pdf" target="_blank">Voir le devis (PDF)</a>
           <a class="bouton-pdf" href="documents/catalogue_TechSolutions.pdf" target="_blank">Voir le catalogue (PDF)</a>
         </p>

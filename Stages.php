@@ -5,19 +5,41 @@
      <title>Portfolio</title>
      <link rel="stylesheet" href="css/Style.css">
    </head>
-   <body class="page-centree">
+   <body class="page-centre">
       <?php include "inc/menu.php"; ?>
        <h1>Stages</h1>
-      <p>Liste de mes stages:</p>
-      <table>
-            <tr>
-              <th>Premiére année</th>
-              <th>Deuxiéme année</th>
-          </tr>
-            <tr>
-              <td>2025-2026</td>
-              <td>2026-2027</td>
-            </tr>
+      <p  class="texte-accueil">Liste de mes stages:</p>
+      <p class="texte-accueil"><strong>Stage en 2027</strong></p>
+      <table border="1" align="center">
+        <tr>
+          <th>Entreprise</th>
+          <th>Durée</th>
+          <th>Lieu</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>a compléter</td>
+          <td>6 semaines</td>
+          <td>a compléter</td>
+          <td></td>
+        </tr>
       </table>
+      <p class="texte-accueil"><strong>Stage en 2028</strong></p>
+      <table border="1" align="center">
+        <tr>
+          <th>Entreprise</th>
+          <th>Durée</th>
+          <th>Lieu</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>a compléter</td>
+          <td>? semaines</td>
+          <td>a compléter</td>
+          <td></td>
+        </tr>
+      </table>
+    </body>
+  </html>
           </body>
           </html>
