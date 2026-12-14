@@ -18,8 +18,9 @@
           <li><strong>Gestion des comptes :</strong> l'administrateur peut ajouter et supprimer les comptes des salariés ; un client peut créer son compte, voir ses informations et supprimer son compte.</li>
           <li><strong>Base de données :</strong> trois tables (utilisateurs, clients, messages) et des requêtes préparées avec PDO pour se protéger des injections SQL.</li>
         </ul>
-         <p>
-          <a class="bouton-pdf" href="documents/Techsolutions Index.pdf" target="_blank">Voir le site web (PDF)</a>
+         <p class="documents">
+          <a class="bouton-pdf" href="documents/TechSolutions Index.pdf" target="_blank">Voir le site web (PDF)</a>
+         </p>
       </div>
 
       <div class="projet">

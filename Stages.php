@@ -5,7 +5,7 @@
      <title>Portfolio</title>
      <link rel="stylesheet" href="css/Style.css">
    </head>
-   <body class="page-centre">
+   <body class="page-centree">
       <?php include "inc/menu.php"; ?>
        <h1>Stages</h1>
       <p  class="texte-accueil">Liste de mes stages:</p>

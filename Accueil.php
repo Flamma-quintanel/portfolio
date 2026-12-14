@@ -5,7 +5,7 @@
      <title>Portfolio</title>
      <link rel="stylesheet" href="css/Style.css">
    </head>
-   <body class="page-centre">
+   <body class="page-centree">
 <?php include "inc/menu.php"; ?>
       <h1>Bienvenue sur mon portfolio</h1>
       <p class="texte-accueil">Je m'appelle Nicolas Quintanel, je suis étudiant en 1ère année de BTS SIO option SISR au lycée Bahuet a Brive.</p>
